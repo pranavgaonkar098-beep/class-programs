@@ -1,6 +1,6 @@
 
 #include <stdio.h>
-void main()
+int main()
 {
 
     int a, b, sum;
@@ -8,5 +8,6 @@ void main()
     scanf("%d %d", &a, &b);
     sum = a + b;
     printf("Sum = %d", sum);
+    return 0 ;
 
 }
